@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Model artefacts and large data
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.pb
+*.tfrecord
+data/
+datasets/
+checkpoints/
+
+# Logs and runs
+logs/
+runs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
